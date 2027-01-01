@@ -1,6 +1,6 @@
 module x-ui
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/Workiva/go-datastructures v1.0.53
@@ -15,7 +15,7 @@ require (
 	github.com/shirou/gopsutil/v3 v3.23.3
 	github.com/xtls/xray-core v1.8.1
 	go.uber.org/atomic v1.10.0
-	golang.org/x/text v0.9.0
+	golang.org/x/text v0.39.0
 	google.golang.org/grpc v1.54.0
 	gorm.io/driver/sqlite v1.5.0
 	gorm.io/gorm v1.25.0
